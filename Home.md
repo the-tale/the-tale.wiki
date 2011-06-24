@@ -1,1 +1,4 @@
-Welcome to the the-tale wiki!
+Отлично, здесь будет главная страница вики.
+
+- [концепт документ](ConceptDoc)
+- [техническая часть](TechnicalDetails)
