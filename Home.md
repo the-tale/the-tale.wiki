@@ -3,3 +3,4 @@
 - [[концепт документ|ConceptDoc]]
 - [[аспекты реализации|TechnicalDetails]]
 - [[пользовательский интерфейс|UserUI]]
+- [[направления оптимизации|OptimizationDirections]]
