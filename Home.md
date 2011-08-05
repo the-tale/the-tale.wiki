@@ -4,3 +4,4 @@
 - [[аспекты реализации|TechnicalDetails]]
 - [[пользовательский интерфейс|UserUI]]
 - [[направления оптимизации|OptimizationDirections]]
+- [[список идей|Ideas]]
