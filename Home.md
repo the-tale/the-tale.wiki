@@ -5,4 +5,5 @@
 - [[аспекты реализации|TechnicalDetails]]
 - [[пользовательский интерфейс|UserUI]]
 - [[направления оптимизации|OptimizationDirections]]
+- [[описание параллельной архитектуры|Parallelization]]
 - [[список идей|Ideas]]
