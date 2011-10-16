@@ -7,4 +7,4 @@
 - [[направления оптимизации|OptimizationDirections]]
 - [[описание параллельной архитектуры|Parallelization]]
 - [[список идей|Ideas]]
-- [[НЕ ЗАБЫТЬ|Ideas]]
+- [[НЕ ЗАБЫТЬ|DoNotForgot]]
