@@ -5,6 +5,8 @@
 
 2. обновить пакеты:
 ```
+pip install kombu
+
 pip install --upgrade git+git@github.com:Tiendil/django-next.git#egg=DjangoNext -r https://raw.github.com/Tiendil/django-next/master/requirements.txt
 
 pip install --upgrade git+git@github.com:Tiendil/pynames.git#egg=Pynames
