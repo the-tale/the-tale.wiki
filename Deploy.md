@@ -1,4 +1,3 @@
-
 ## Подготовка кода
 
 1. Сгенерировать статические файлы и добавить в репозиторий
@@ -14,6 +13,8 @@ useradd the-tale
 passwd the-tale
 ```
 
+1. сгенерировать ssh ключ и добавить в список разрешённых на github
+
 1. Обновить пакеты:
 ```
 pip install kombu
@@ -21,8 +22,12 @@ pip install kombu
 pip install --upgrade git+git@github.com:Tiendil/django-next.git#egg=DjangoNext -r https://raw.github.com/Tiendil/django-next/master/requirements.txt
 
 pip install --upgrade git+git@github.com:Tiendil/pynames.git#egg=Pynames
+```
 
-pip install --upgrade git+ssh://git@github.com/Tiendil/the-tale.git#egg=TheTale
+1. обновить код проекта
+```
+rm -rf ./source
+git clone git@github.com:Tiendil/the-tale.git
 ```
 
 1. Синхронизировать базу
