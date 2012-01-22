@@ -31,10 +31,11 @@ B
 
 1. Конфигурация RabbitMQ
 ```
-rabbitmqctl add_user the_tale the_tale"
-rabbitmqctl add_vhost '/the_tale'
-rabbitmqctl  set_permissions -p '/the_tale' the_tale ".*" ".*" ".*" 
+rabbitmqctl add_user the_tale "the_tale"
+rabbitmqctl add_vhost "/the_tale"
+rabbitmqctl  set_permissions -p "/the_tale" the_tale ".*" ".*" ".*" 
 ```
+Автоматический запуск, если не настроен.
 
 1. Сгенерировать ssh ключ и добавить в список разрешённых на github
 
