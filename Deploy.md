@@ -3,7 +3,7 @@
 ./manage.py portal_prepair_release
 ```
 
-2. обновить пакеты:
+2. Обновить пакеты:
 ```
 pip install kombu
 
@@ -15,7 +15,6 @@ pip install --upgrade git+ssh://git@github.com/Tiendil/the-tale.git#egg=TheTale
 ```
 
 3. Переопределить настройки
-
 ```
 DCONT_DIR
 ```
