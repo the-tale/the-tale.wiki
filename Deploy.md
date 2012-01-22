@@ -13,9 +13,21 @@ useradd the-tale
 passwd the-tale
 ```
 
-1. сгенерировать ssh ключ и добавить в список разрешённых на github
+1. Установить необходимые пакеты
+```
+aptitude install apache postgres rabbitmq python-pip
+pip install virtual-env
+```
 
-1. Обновить пакеты:
+1. Конфигурация apache 
+
+1. Конфигурация postgres
+
+1. Конфигурация RabbitMQ
+
+1. Сгенерировать ssh ключ и добавить в список разрешённых на github
+
+1. Обновить питоновские пакеты:
 ```
 pip install kombu
 
@@ -27,7 +39,7 @@ pip install --upgrade git+git@github.com:Tiendil/pynames.git#egg=Pynames
 1. обновить код проекта
 ```
 rm -rf ./source
-git clone git@github.com:Tiendil/the-tale.git
+git clone git@github.com:Tiendil/the-tale.git ./source
 ```
 
 1. Синхронизировать базу
