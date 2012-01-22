@@ -9,7 +9,7 @@ pip install git+git@github.com:Tiendil/django-next.git#egg=DjangoNext -r https:/
 
 pip install git+git@github.com:Tiendil/pynames.git#egg=Pynames
 
-pip install git@github.com:Tiendil/the-tale.git#egg=TheTale
+pip install git+ssh://git@github.com/Tiendil/the-tale.git
 
 
 
