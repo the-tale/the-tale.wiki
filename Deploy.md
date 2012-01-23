@@ -29,7 +29,7 @@ pip install virtualenv
 
 1. создать виртуальное окружение
 ```
-virtual-env /home/the_tale/env
+virtualenv /home/the_tale/env
 ```
 
 1. Конфигурация apache 
