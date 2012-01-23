@@ -27,7 +27,7 @@ usermod -s /bin/bash the_tale
 
 1. Установить необходимые пакеты
 ```
-aptitude install apache2 postgresql rabbitmq-server python-pip git
+aptitude install apache2 postgresql rabbitmq-server python-pip git emacs
 pip install virtualenv
 ```
 
