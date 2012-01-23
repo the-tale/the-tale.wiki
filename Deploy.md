@@ -13,10 +13,23 @@ useradd the-tale
 passwd the-tale
 ```
 
+1. структура каталогов (создавать на надо)
+```
+/home/the_tale/
+               env/
+               source/
+               dcont/
+```
+
 1. Установить необходимые пакеты
 ```
 aptitude install apache2 postgres rabbitmq python-pip
 pip install virtual-env
+```
+
+1. создать виртуальное окружение
+```
+virtual-env /home/the_tale/env
 ```
 
 1. Конфигурация apache 
