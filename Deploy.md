@@ -84,3 +84,5 @@ git clone git@github.com:Tiendil/the-tale.git ./source
 
 DCONT_DIR = "/home/the_tale/dcont/"
 ```
+
+1. создать символическую ссылку в /home/the_tale/source/the_tale/ на /home/the_tale/conf/settings_local.py
