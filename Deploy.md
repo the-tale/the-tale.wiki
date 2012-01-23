@@ -9,8 +9,8 @@
 
 1. создать пользователя для портала
 ```
-useradd the-tale
-passwd the-tale
+useradd the_tale
+passwd the_tale
 ```
 
 1. структура каталогов (создавать на надо)
