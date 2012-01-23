@@ -9,8 +9,9 @@
 
 1. создать пользователя для портала
 ```
-useradd the_tale
+useradd the_tale -d /hone/the_tale -m
 passwd the_tale
+usermod -s /bin/bash the_tale
 ```
 
 1. структура каталогов (создавать на надо)
