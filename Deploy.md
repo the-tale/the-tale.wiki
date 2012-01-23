@@ -20,6 +20,7 @@ usermod -s /bin/bash the_tale
                env/
                source/
                dcont/
+               conf/
 ```
 
 1. создать каталог dcont
