@@ -78,7 +78,7 @@ git clone git@github.com:Tiendil/the-tale.git ./source
 ./manage.py migrate
 ```
 
-1. Переопределить настройки
+1. создать ./conf/settings_local.py 
 ```
-DCONT_DIR
+DCONT_DIR = "/home/the_tale/dcont/"
 ```
