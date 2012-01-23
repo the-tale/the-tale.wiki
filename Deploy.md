@@ -80,5 +80,7 @@ git clone git@github.com:Tiendil/the-tale.git ./source
 
 1. создать ./conf/settings_local.py 
 ```
+# coding: utf-8
+
 DCONT_DIR = "/home/the_tale/dcont/"
 ```
