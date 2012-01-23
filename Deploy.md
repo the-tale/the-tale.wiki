@@ -23,8 +23,8 @@ passwd the_tale
 
 1. Установить необходимые пакеты
 ```
-aptitude install apache2 postgresql rabbitmq python-pip
-pip install virtual-env
+aptitude install apache2 postgresql rabbitmq-server python-pip
+pip install virtualenv
 ```
 
 1. создать виртуальное окружение
