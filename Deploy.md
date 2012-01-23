@@ -22,6 +22,8 @@ usermod -s /bin/bash the_tale
                dcont/
 ```
 
+1. создать каталог dcont
+
 1. Установить необходимые пакеты
 ```
 aptitude install apache2 postgresql rabbitmq-server python-pip git
