@@ -52,6 +52,11 @@ virtualenv /home/the_tale/env
 a2ensite lostquery
 service apache2 reload
 ```
+в /etc/hostname прописать хост the-tale.org
+выполнить 
+```
+hostname the-tale.org
+```
 
 1. Конфигурация postgres
 ```
