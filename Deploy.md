@@ -47,7 +47,11 @@ virtualenv /home/the_tale/env
     MaxClients            5
     MaxRequestsPerChild   0
 </IfModule>
+```
 
+```
+a2ensite lostquery
+service apache2 reload
 ```
 
 1. Конфигурация postgres
