@@ -28,7 +28,7 @@ usermod -s /bin/bash the_tale
 
 1. Установить необходимые пакеты
 ```
-aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev
+aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi
 pip install virtualenv psycopg2 south
 ```
 
@@ -48,7 +48,6 @@ virtualenv /home/the_tale/env
     MaxRequestsPerChild   0
 </IfModule>
 ```
-
 ```
 a2ensite lostquery
 service apache2 reload
