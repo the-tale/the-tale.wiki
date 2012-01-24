@@ -43,7 +43,12 @@ A
 
 1. Конфигурация postgres
 ```
-B
+sudo -u postgres psql postgres
+\password postgres
+Ctrl^D
+
+sudo -u postgres createuser -D -A -P the_tale
+sudo -u postgres createdb -O the_tale the_tale
 ```
 
 1. Конфигурация RabbitMQ
@@ -81,6 +86,17 @@ git clone git@github.com:Tiendil/the-tale.git ./source
 1. создать ./conf/settings_local.py 
 ```
 # coding: utf-8
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'the_tale',
+        'USER': 'the_tale',
+        'PASSWORD': 'the_tale',
+        'HOST': '',
+        'PORT': '',
+    }
+}
 
 DCONT_DIR = "/home/the_tale/dcont/"
 ```
