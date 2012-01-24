@@ -38,7 +38,15 @@ virtualenv /home/the_tale/env
 
 1. Конфигурация apache 
 ```
-A
+# /etc/apache2/httpd.conf
+<IfModule mpm_prefork_module>
+    StartServers          5
+    MinSpareServers       5
+    MaxSpareServers       5
+    MaxClients            5
+    MaxRequestsPerChild   0
+</IfModule>
+
 ```
 
 1. Конфигурация postgres
