@@ -140,6 +140,7 @@ DATABASES = {
 DCONT_DIR = "/home/the_tale/dcont/"
 ```
 
+1. перезапустить apache
 ```
 a2ensite lostquery
 service apache2 reload
