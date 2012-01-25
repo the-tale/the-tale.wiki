@@ -127,6 +127,12 @@ cd ./source/the_tale
 ln -s ../../conf/settings_local.py
 ```
 
+1. создать символическую ссылку в /home/the_tale/source/the_tale/static/ на ~/env/lib/python2.7/site-packages/django/contrib/admin/media
+```
+cd ./source/the_tale/static/
+ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media ./admin
+```
+
 1. генерация карты
 ```
 ./manage.py map_create_test_map
