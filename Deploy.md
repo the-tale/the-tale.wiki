@@ -126,3 +126,8 @@ DCONT_DIR = "/home/the_tale/dcont/"
 cd ./source/the_tale
 ln -s ../../conf/settings_local.py
 ```
+
+1. генерация карты
+```
+./manage.py map_create_test_map
+```
