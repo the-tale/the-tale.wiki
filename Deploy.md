@@ -23,6 +23,9 @@ usermod -s /bin/bash the_tale
                conf/
                logs/
 ```
+```
+chmod -R 776 ./dcont/
+```
 
 1. создать каталог dcont
 
