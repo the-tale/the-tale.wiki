@@ -241,5 +241,9 @@ ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media ./admin
 ```
 ./manage.py map_create_test_map
 ./manage.py places_sync
+```
+
+1. запустить рабочих
+```
 ./scripts/workers.sh start
 ```
