@@ -183,17 +183,18 @@ pip install --upgrade git+git://github.com/Tiendil/pynames.git#egg=Pynames
 
 1. обновить код проекта
 ```
-rm -rf ./source
-git clone git@github.com:Tiendil/the-tale.git ./source
+rm -rf ~/source
+git clone git@github.com:Tiendil/the-tale.git ~/source
 ```
 
 1. Синхронизировать базу
 ```
+cd ~/source/the_tale
 ./manage.py syncdb
 ./manage.py migrate
 ```
 
-1. создать ./conf/settings_local.py 
+1. создать ~/conf/settings_local.py 
 ```
 # coding: utf-8
 
@@ -213,13 +214,13 @@ DCONT_DIR = "/home/the_tale/dcont/"
 
 1. создать символическую ссылку в /home/the_tale/source/the_tale/ на /home/the_tale/conf/settings_local.py
 ```
-cd ./source/the_tale
+cd ~/source/the_tale
 ln -s ../../conf/settings_local.py
 ```
 
 1. создать символическую ссылку в /home/the_tale/source/the_tale/static/ на ~/env/lib/python2.7/site-packages/django/contrib/admin/media
 ```
-cd ./source/the_tale/static/
+cd ~/source/the_tale/static/
 ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media ./admin
 ```
 
