@@ -31,13 +31,22 @@ chmod -R 777 ./dcont/
 
 1. Установить необходимые пакеты
 ```
-aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi
+aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi postfix
 pip install virtualenv psycopg2 south
 ```
 
 1. создать виртуальное окружение
 ```
 virtualenv /home/the_tale/env
+```
+
+1. Конфигурация postfix (при установке указать сервером the-tale.org)
+```
+# /etc/postfix/main.cf
+myorigin = $mydomain
+#relayhost = $mydomain
+inet_interfaces = loopback-only
+local_transport = error:local delivery is disabled
 ```
 
 1. Конфигурация apache: /etc/apache2/httpd.conf
@@ -138,6 +147,10 @@ DATABASES = {
 }
 
 DCONT_DIR = "/home/the_tale/dcont/"
+
+SERVER_EMAIL = 'game@the-tale.org'
+ADMINS = (('Tiendil', 'a.eletsky@gmail.com'), )
+EMAIL_HOST = 'localhost'
 ```
 
 1. перезапустить apache
