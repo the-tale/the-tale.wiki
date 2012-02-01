@@ -32,7 +32,7 @@ chmod -R 777 ./dcont/
 1. Установить необходимые пакеты
 ```
 aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi postfix
-pip install virtualenv psycopg2 south
+pip install virtualenv psycopg2 south postmarkup
 ```
 
 1. создать виртуальное окружение
