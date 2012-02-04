@@ -139,7 +139,7 @@ pip install --upgrade "git+git://github.com/Tiendil/dext.git#egg=Dext" -r https:
 
 pip install --upgrade git+git://github.com/Tiendil/pynames.git#egg=Pynames
 
-pip install --upgrade git+git://github.com/Tiendil/the-tale.git#egg=TheTale
+pip install --upgrade git+ssh://git@github.com/Tiendil/the-tale.git#egg=TheTale
 ```
 
 1. создать символическую ссылку на код проекта
