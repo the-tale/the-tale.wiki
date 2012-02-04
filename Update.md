@@ -4,7 +4,6 @@ service apache2 stop
 ```
 
 1. от юзера
-
 ```
 cd ~/project 
 ./scripts/workers.sh stop
