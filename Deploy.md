@@ -9,14 +9,14 @@
 
 1. создать пользователя для портала
 ```
-useradd the_tale -d /hone/the_tale -m
-passwd the_tale
-usermod -s /bin/bash the_tale
+useradd the-tale -d /hone/the_tale -m
+passwd the-tale
+usermod -s /bin/bash the-tale
 ```
 
 1. структура каталогов (создавать на надо)
 ```
-/home/the_tale/
+/home/the-tale/
                env/
                source/
                dcont/
@@ -26,18 +26,18 @@ usermod -s /bin/bash the_tale
 
 1. создать каталог dcont
 ```
-chmod -R 777 ./dcont/
+chmod -R 777 /home/the-tale/dcont/
 ```
 
 1. Установить необходимые пакеты
 ```
 aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi postfix
-pip install virtualenv psycopg2 south postmarkup markdown
+pip install virtualenv
 ```
 
 1. создать виртуальное окружение
 ```
-virtualenv /home/the_tale/env
+virtualenv /home/the-tale/env
 ```
 
 1. Конфигурация postfix (при установке указать сервером the-tale.org)
@@ -52,10 +52,10 @@ local_transport = error:local delivery is disabled
 1. Конфигурация apache: /etc/apache2/httpd.conf
 ```
 <IfModule mpm_prefork_module>
-    StartServers          5
-    MinSpareServers       5
-    MaxSpareServers       5
-    MaxClients            5
+    StartServers          4
+    MinSpareServers       4
+    MaxSpareServers       4
+    MaxClients            4
     MaxRequestsPerChild   0
 </IfModule>
 ```
@@ -68,32 +68,32 @@ NameVirtualHost the-tale.org:80
   ServerName the-tale.org
   ServerAdmin a.eletsky@gmail.com
 
-  DocumentRoot /home/the_tale/
-  Alias /static/ /home/the_tale/source/the_tale/static/
-  Alias /dcont/ /home/the_tale/dcont/
+  DocumentRoot /home/the-tale/
+  Alias /static/ /home/the-tale/source/the_tale/static/
+  Alias /dcont/ /home/the-tale/dcont/
   
-  ErrorLog /home/the_tale/logs/apache_errors.log
-  CustomLog /home/the_tale/logs/apache_access.log combined
+  ErrorLog /home/the-tale/logs/apache_errors.log
+  CustomLog /home/the-tale/logs/apache_access.log combined
 
   <directory />
     Options FollowSymLinks
     AllowOverride None
   </directory>
 
-  <directory /home/the_tale/source/the_tale/static>
+  <directory /home/the-tale/source/the_tale/static>
     Order allow,deny
     allow from all
   </directory>
 
-  <directory /home/the_tale/dcont>
+  <directory /home/the-tale/dcont>
     Order allow,deny
     allow from all
   </directory>
 
   # WSGIDaemonProcess the_tale.org display-name=lostquery user=www-data processes=2 threads=15
-  WSGIScriptAlias / /home/the_tale/conf/wsgi.py
+  WSGIScriptAlias / /home/the-tale/conf/wsgi.py
  
-  <Directory /home/the_tale/conf/>
+  <Directory /home/the-tale/conf/>
     <Files wsgi.py>
       Order deny,allow
       Allow from all
@@ -117,15 +117,14 @@ import site
 
 # Add the virtual Python environment site-packages directory to the path
 
-site.addsitedir('/home/the_tale/env/lib/python2.7/site-packages')
+site.addsitedir('/home/the-tale/env/lib/python2.7/site-packages')
 
 import django.core.handlers.wsgi
 
 # Avoid ``[Errno 13] Permission denied: '/var/www/.python-eggs'`` messages
 #os.environ['PYTHON_EGG_CACHE'] = '/www/lostquery.com/mod_wsgi/egg-cache'
 
-#If your project is not on your PYTHONPATH by default you can add the following
-sys.path.append('/home/the_tale/source/the_tale')
+sys.path.append('/home/the-tale/source/the_tale')
 os.environ['DJANGO_SETTINGS_MODULE'] = 'settings'
 
 application = django.core.handlers.wsgi.WSGIHandler()
@@ -138,15 +137,15 @@ application = django.core.handlers.wsgi.WSGIHandler()
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'the_tale',
-        'USER': 'the_tale',
-        'PASSWORD': 'the_tale',
+        'NAME': 'the-tale',
+        'USER': 'the-tale',
+        'PASSWORD': 'the-tale',
         'HOST': 'localhost',
         'PORT': '',
     }
 }
 
-DCONT_DIR = "/home/the_tale/dcont/"
+DCONT_DIR = "/home/the-tale/dcont/"
 
 SERVER_EMAIL = 'game@the-tale.org'
 ADMINS = (('Tiendil', 'a.eletsky@gmail.com'), )
@@ -170,15 +169,15 @@ sudo -u postgres psql postgres
 \password postgres
 Ctrl^D
 
-sudo -u postgres createuser -D -A -P the_tale
-sudo -u postgres createdb -O the_tale the_tale
+sudo -u postgres createuser -D -A -P the-tale
+sudo -u postgres createdb -O the-tale the-tale
 ```
 
 1. Конфигурация RabbitMQ
 ```
-rabbitmqctl add_user the_tale "the_tale"
-rabbitmqctl add_vhost "/the_tale"
-rabbitmqctl  set_permissions -p "/the_tale" the_tale ".*" ".*" ".*" 
+rabbitmqctl add_user the-tale "the-tale"
+rabbitmqctl add_vhost "/the-tale"
+rabbitmqctl  set_permissions -p "/the-tale" the-tale ".*" ".*" ".*" 
 ```
 Автоматический запуск, если не настроен.
 
@@ -187,9 +186,9 @@ rabbitmqctl  set_permissions -p "/the_tale" the_tale ".*" ".*" ".*"
 1. Обновить питоновские пакеты:
 ```
 . ./env/bin/activate
-pip install kombu
+pip install kombu psycopg2 south postmarkup markdown
 
-pip install --upgrade "git+git://github.com/Tiendil/django-next.git#egg=DjangoNext" -r https://raw.github.com/Tiendil/django-next/master/requirements.txt
+pip install --upgrade "git+git://github.com/Tiendil/dext.git#egg=Dext" -r https://raw.github.com/Tiendil/dext/master/requirements.txt
 
 pip install --upgrade git+git://github.com/Tiendil/pynames.git#egg=Pynames
 ```
@@ -214,27 +213,26 @@ cd ~/source/the_tale
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'the_tale',
-        'USER': 'the_tale',
-        'PASSWORD': 'the_tale',
+        'NAME': 'the-tale',
+        'USER': 'the-tale',
+        'PASSWORD': 'the-tale',
         'HOST': '',
         'PORT': '',
     }
 }
 
-DCONT_DIR = "/home/the_tale/dcont/"
+DCONT_DIR = "/home/the-tale/dcont/"
 ```
 
-1. создать символическую ссылку в /home/the_tale/source/the_tale/ на /home/the_tale/conf/settings_local.py
+1. создать символическую ссылку в /home/the-tale/source/the_tale/ на /home/the-tale/conf/settings_local.py
 ```
-cd ~/source/the_tale
-ln -s ../../conf/settings_local.py
+ln -s /home/the-tale/conf/settings_local.py  /home/the-tale/source/the_tale/settings_local.py
 ```
 
-1. создать символическую ссылку в /home/the_tale/source/the_tale/static/ на ~/env/lib/python2.7/site-packages/django/contrib/admin/media
+1. создать символическую ссылку в /home/the-tale/source/the_tale/static/ на ~/env/lib/python2.7/site-packages/django/contrib/admin/media
 ```
 cd ~/source/the_tale/static/
-ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media ./admin
+ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media /home/the-tale/env/lib/python2.7/site-packages/django/contrib/admin/media
 ```
 
 1. генерация карты
