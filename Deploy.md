@@ -125,7 +125,7 @@ sudo -u postgres createdb -O the-tale the-tale
 ```
 rabbitmqctl add_user the-tale "the-tale"
 rabbitmqctl add_vhost "/the-tale"
-rabbitmqctl  set_permissions -p "/the-tale" the-tale ".*" ".*" ".*" 
+rabbitmqctl  set_permissions -p "/the-tale" "the-tale" ".*" ".*" ".*" 
 ```
 Автоматический запуск, если не настроен.
 
