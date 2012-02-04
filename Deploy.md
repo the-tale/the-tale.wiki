@@ -49,6 +49,7 @@ inet_interfaces = loopback-only
 local_transport = error:local delivery is disabled
 ```
 
+1. [[конфигурация apache|deploy-apache]]
 1. Конфигурация apache: /etc/apache2/httpd.conf
 ```
 <IfModule mpm_prefork_module>
