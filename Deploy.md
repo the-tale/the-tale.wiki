@@ -99,6 +99,8 @@ DCONT_DIR = "/home/the-tale/dcont/"
 SERVER_EMAIL = 'game@the-tale.org'
 ADMINS = (('Tiendil', 'a.eletsky@gmail.com'), )
 EMAIL_HOST = 'localhost'
+
+NEWS_FORUM_CATEGORY_SLUG = 'news'
 ```
 
 1. перезапустить apache
