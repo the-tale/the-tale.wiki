@@ -154,24 +154,6 @@ cd ~/project
 ./manage.py migrate
 ```
 
-1. создать ~/conf/settings_local.py 
-```
-# coding: utf-8
-
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'the-tale',
-        'USER': 'the-tale',
-        'PASSWORD': 'the-tale',
-        'HOST': '',
-        'PORT': '',
-    }
-}
-
-DCONT_DIR = "/home/the-tale/dcont/"
-```
-
 1. создать символическую ссылку в /home/the-tale/project/ на /home/the-tale/conf/settings_local.py
 ```
 ln -s /home/the-tale/conf/settings_local.py  /home/the-tale/project/settings_local.py
