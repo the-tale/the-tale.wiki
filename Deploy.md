@@ -28,6 +28,7 @@ usermod -s /bin/bash the-tale
 ```
 mkdir /home/the-tale/dcont
 mkdir /home/the-tale/conf
+mkdir /home/the-tale/logs
 
 chmod -R 777 /home/the-tale/dcont/
 ```
