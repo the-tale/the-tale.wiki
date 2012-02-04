@@ -147,13 +147,6 @@ pip install --upgrade git+git://github.com/Tiendil/the-tale.git#egg=TheTale
 ln -s ~/env/lib/python2.7/site-packages/the_tale /home/the-tale/project
 ```
 
-1. Синхронизировать базу
-```
-cd ~/project
-./manage.py syncdb
-./manage.py migrate
-```
-
 1. создать символическую ссылку в /home/the-tale/project/ на /home/the-tale/conf/settings_local.py
 ```
 ln -s /home/the-tale/conf/settings_local.py  /home/the-tale/project/settings_local.py
@@ -162,6 +155,13 @@ ln -s /home/the-tale/conf/settings_local.py  /home/the-tale/project/settings_loc
 1. создать символическую ссылку в /home/the-tale/project/static/ на ~/env/lib/python2.7/site-packages/django/contrib/admin/media
 ```
 ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media /home/the-tale/project/static/admin
+```
+
+1. Синхронизировать базу
+```
+cd ~/project
+./manage.py syncdb
+./manage.py migrate
 ```
 
 1. генерация карты
