@@ -55,3 +55,8 @@ NameVirtualHost the-tale.org:80
 ```
 
 1. в /etc/apache2/sites-enabled/ сделать ссылку на /etc/apache2/sites-available/the-tale.org
+
+1. добавить в апач в группу проекта
+```
+usermod -a -G the-tale www-data
+```
