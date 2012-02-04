@@ -1,3 +1,10 @@
+1. от рута 
+```
+service apache2 stop
+```
+
+1. от юзера
+
 ```
 cd ~/project 
 ./scripts/workers.sh stop
@@ -21,4 +28,9 @@ chmod +x ./manage.py
 ./manage.py migrate
 
 ./scripts/workers.sh start
+```
+
+1. от рута 
+```
+service apache2 start
 ```
