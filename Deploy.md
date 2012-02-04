@@ -60,10 +60,6 @@ import os
 import sys
 import site
 
-#sys.stdout = sys.stderr
-
-# Add the virtual Python environment site-packages directory to the path
-
 site.addsitedir('/home/the-tale/env/lib/python2.7/site-packages')
 
 import django.core.handlers.wsgi
