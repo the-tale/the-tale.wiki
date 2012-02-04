@@ -24,8 +24,11 @@ usermod -s /bin/bash the-tale
                logs/
 ```
 
-1. создать каталог dcont
+1. создать каталоги
 ```
+mkdir /home/the-tale/dcont
+mkdir /home/the-tale/conf
+
 chmod -R 777 /home/the-tale/dcont/
 ```
 
