@@ -102,7 +102,6 @@ EMAIL_HOST = 'localhost'
 
 1. перезапустить apache
 ```
-a2ensite lostquery
 service apache2 reload
 ```
 в /etc/hostname прописать хост the-tale.org
