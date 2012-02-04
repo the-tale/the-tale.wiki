@@ -157,6 +157,11 @@ ln -s /home/the-tale/conf/settings_local.py  /home/the-tale/project/settings_loc
 ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media /home/the-tale/project/static/admin
 ```
 
+1. Разрешить исполнение manage.py
+```
+chmod +x ./manage.py
+```
+
 1. Синхронизировать базу
 ```
 cd ~/project
