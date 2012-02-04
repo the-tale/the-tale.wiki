@@ -1,5 +1,6 @@
 ```
-cd ~/project ./scripts/workers.sh start
+cd ~/project 
+./scripts/workers.sh start
 
 . ~/env/bin/activate
 
