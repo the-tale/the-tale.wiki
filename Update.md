@@ -1,6 +1,6 @@
 ```
 cd ~/project 
-./scripts/workers.sh start
+./scripts/workers.sh stop
 
 . ~/env/bin/activate
 
