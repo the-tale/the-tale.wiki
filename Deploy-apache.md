@@ -20,7 +20,7 @@ NameVirtualHost the-tale.org:80
   ServerAdmin a.eletsky@gmail.com
 
   DocumentRoot /home/the-tale/
-  Alias /static/ /home/the-tale/source/the_tale/static/
+  Alias /static/ /home/the-tale/project/static/
   Alias /dcont/ /home/the-tale/dcont/
   
   ErrorLog /home/the-tale/logs/apache_errors.log
@@ -31,7 +31,7 @@ NameVirtualHost the-tale.org:80
     AllowOverride None
   </directory>
 
-  <directory /home/the-tale/source/the_tale/static>
+  <directory /home/the-tale/project/static>
     Order allow,deny
     allow from all
   </directory>
@@ -41,7 +41,7 @@ NameVirtualHost the-tale.org:80
     allow from all
   </directory>
 
-  # WSGIDaemonProcess the_tale.org display-name=lostquery user=www-data processes=2 threads=15
+  # WSGIDaemonProcess the-tale.org display-name=lostquery user=www-data processes=2 threads=15
   WSGIScriptAlias / /home/the-tale/conf/wsgi.py
  
   <Directory /home/the-tale/conf/>
