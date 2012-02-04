@@ -9,7 +9,7 @@
 
 1. создать пользователя для портала
 ```
-useradd the-tale -d /hone/the_tale -m
+useradd the-tale -d /home/the-tale -m
 passwd the-tale
 usermod -s /bin/bash the-tale
 ```
@@ -18,7 +18,7 @@ usermod -s /bin/bash the-tale
 ```
 /home/the-tale/
                env/
-               source/
+               project/
                dcont/
                conf/
                logs/
@@ -67,7 +67,7 @@ import django.core.handlers.wsgi
 # Avoid ``[Errno 13] Permission denied: '/var/www/.python-eggs'`` messages
 #os.environ['PYTHON_EGG_CACHE'] = '/www/lostquery.com/mod_wsgi/egg-cache'
 
-sys.path.append('/home/the-tale/source/the_tale')
+sys.path.append('/home/the-tale/project')
 os.environ['DJANGO_SETTINGS_MODULE'] = 'settings'
 
 application = django.core.handlers.wsgi.WSGIHandler()
@@ -126,7 +126,7 @@ rabbitmqctl  set_permissions -p "/the-tale" the-tale ".*" ".*" ".*"
 
 1. Сгенерировать ssh ключ и добавить в список разрешённых на github
 
-1. Обновить питоновские пакеты:
+1. Обновить питоновские пакеты и устнаовить код проекта:
 ```
 . ./env/bin/activate
 pip install kombu psycopg2 south postmarkup markdown
@@ -134,17 +134,18 @@ pip install kombu psycopg2 south postmarkup markdown
 pip install --upgrade "git+git://github.com/Tiendil/dext.git#egg=Dext" -r https://raw.github.com/Tiendil/dext/master/requirements.txt
 
 pip install --upgrade git+git://github.com/Tiendil/pynames.git#egg=Pynames
+
+pip install --upgrade git+git://github.com/Tiendil/the-tale.git#egg=TheTale
 ```
 
-1. обновить код проекта
+1. создать символическую ссылку на код проекта
 ```
-rm -rf ~/source
-git clone git@github.com:Tiendil/the-tale.git ~/source
+ln -s ~/env/lib/python2.7/site-packages/the_tale /home/the-tale/project
 ```
 
 1. Синхронизировать базу
 ```
-cd ~/source/the_tale
+cd ~/project
 ./manage.py syncdb
 ./manage.py migrate
 ```
@@ -167,15 +168,14 @@ DATABASES = {
 DCONT_DIR = "/home/the-tale/dcont/"
 ```
 
-1. создать символическую ссылку в /home/the-tale/source/the_tale/ на /home/the-tale/conf/settings_local.py
+1. создать символическую ссылку в /home/the-tale/project/ на /home/the-tale/conf/settings_local.py
 ```
-ln -s /home/the-tale/conf/settings_local.py  /home/the-tale/source/the_tale/settings_local.py
+ln -s /home/the-tale/conf/settings_local.py  /home/the-tale/project/settings_local.py
 ```
 
-1. создать символическую ссылку в /home/the-tale/source/the_tale/static/ на ~/env/lib/python2.7/site-packages/django/contrib/admin/media
+1. создать символическую ссылку в /home/the-tale/project/static/ на ~/env/lib/python2.7/site-packages/django/contrib/admin/media
 ```
-cd ~/source/the_tale/static/
-ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media /home/the-tale/env/lib/python2.7/site-packages/django/contrib/admin/media
+ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media /home/the-tale/project/static/admin
 ```
 
 1. генерация карты
