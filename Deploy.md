@@ -160,8 +160,8 @@ ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media /home/the-tal
 1. Синхронизировать базу
 ```
 cd ~/project
-./manage.py syncdb
-./manage.py migrate
+python ./manage.py syncdb
+python ./manage.py migrate
 ```
 
 1. генерация карты
