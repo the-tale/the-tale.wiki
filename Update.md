@@ -1,10 +1,7 @@
-1. от рута 
+от юзера
 ```
-service apache2 stop
-```
+cp ./conf/503.html ./dcont/503.html
 
-1. от юзера
-```
 cd ~/project 
 ./scripts/workers.sh stop
 
@@ -27,9 +24,6 @@ chmod +x ./manage.py
 ./manage.py migrate
 
 ./scripts/workers.sh start
-```
 
-1. от рута 
-```
-service apache2 start
+rm -f  ./dcont/503.html
 ```
