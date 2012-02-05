@@ -26,6 +26,13 @@ NameVirtualHost the-tale.org:80
   ErrorLog /home/the-tale/logs/apache_errors.log
   CustomLog /home/the-tale/logs/apache_access.log combined
 
+  ErrorDocument 503 /dcont/503.html
+  RewriteEngine On
+  RewriteCond %{REQUEST_URI} !^\/dcont\/503\.html$
+  RewriteCond /home/the-tale/dcont/503.html -f
+  RewriteCond %{REMOTE_ADDR} !^0\.0\.0\.0$
+  RewriteRule .* - [R=503,L]
+
   <directory />
     Options FollowSymLinks
     AllowOverride None
