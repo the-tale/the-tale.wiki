@@ -57,6 +57,19 @@ local_transport = error:local delivery is disabled
 
 1. [[конфигурация apache|deploy-apache]]
 
+1. ~/conf/503.html
+```html
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <title>Извините, сайт закрыт на обслуживание</title>
+</head>
+<body>
+  <h1>Извините, сайт закрыт на обслуживание</h1>
+</body>
+</html>
+```
+
 
 1. ./conf/wsgi.py
 ```python
