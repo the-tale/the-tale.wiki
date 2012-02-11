@@ -20,7 +20,7 @@ NameVirtualHost the-tale.org:80
   ServerAdmin a.eletsky@gmail.com
 
   DocumentRoot /home/the-tale/
-  Alias /static/ /home/the-tale/project/static/
+  Alias /static/ /home/the-tale/static/
   Alias /dcont/ /home/the-tale/dcont/
   
   ErrorLog /home/the-tale/logs/apache_errors.log
@@ -38,7 +38,7 @@ NameVirtualHost the-tale.org:80
     AllowOverride None
   </directory>
 
-  <directory /home/the-tale/project/static>
+  <directory /home/the-tale/static>
     Order allow,deny
     allow from all
   </directory>
