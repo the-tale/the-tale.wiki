@@ -22,6 +22,7 @@ usermod -s /bin/bash the-tale
                dcont/
                conf/
                logs/
+               static/
 ```
 
 1. создать каталоги
@@ -29,6 +30,7 @@ usermod -s /bin/bash the-tale
 mkdir /home/the-tale/dcont
 mkdir /home/the-tale/conf
 mkdir /home/the-tale/logs
+mkdir /home/the-tale/static
 
 chmod -R 777 /home/the-tale/dcont/
 ```
