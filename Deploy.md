@@ -139,7 +139,7 @@ rabbitmqctl  set_permissions -p "/the-tale" "the-tale" ".*" ".*" ".*"
 1. Обновить питоновские пакеты и устнаовить код проекта:
 ```
 . ./env/bin/activate
-pip install kombu psycopg2 south postmarkup markdown
+pip install kombu psycopg2 south postmarkup markdown pymorphy
 
 pip install --upgrade "git+git://github.com/Tiendil/dext.git#egg=Dext" -r https://raw.github.com/Tiendil/dext/master/requirements.txt
 
