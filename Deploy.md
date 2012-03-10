@@ -61,6 +61,8 @@ local_transport = error:local delivery is disabled
 
 1. [[~/conf/503.html|503.html]]
 
+1. [[конфигурация newrelic|https://newrelic.com/docs/python/python-agent-installation]]
+
 1. ./conf/wsgi.py
 ```python
 # coding: utf-8
