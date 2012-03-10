@@ -48,7 +48,8 @@ NameVirtualHost the-tale.org:80
     allow from all
   </directory>
 
-  # WSGIDaemonProcess the-tale.org display-name=lostquery user=www-data processes=2 threads=15
+  WSGIDaemonProcess the-tale.org user=the-tale group=the-tale processes=4 threads=1
+  WSGIProcessGroup the-tale.org
   WSGIScriptAlias / /home/the-tale/conf/wsgi.py
  
   <Directory /home/the-tale/conf/>
