@@ -39,7 +39,7 @@ chmod -R 777 /home/the-tale/dcont/
 ```
 aptitude update
 aptitude upgrade
-aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi postfix
+aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi postfix psmisc
 pip install virtualenv
 ```
 
