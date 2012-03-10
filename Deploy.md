@@ -79,7 +79,13 @@ import django.core.handlers.wsgi
 sys.path.append('/home/the-tale/project')
 os.environ['DJANGO_SETTINGS_MODULE'] = 'settings'
 
+import newrelic.agent
+
+newrelic.agent.initialize('/home/the-tale/conf/newrelic.ini')
+
 application = django.core.handlers.wsgi.WSGIHandler()
+
+application = newrelic.agent.wsgi_application()(application)
 ```
 
 1. ./conf/settings_local.py
