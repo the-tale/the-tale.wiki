@@ -9,4 +9,5 @@
 - [[список идей|Ideas]]
 - [[деплой|Deploy]]
 - [[обновление|Update]]
+- [[регламенты обновлений|UpdateReglaments]]
 - [[НЕ ЗАБЫТЬ|DoNotForgot]]
