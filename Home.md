@@ -11,3 +11,4 @@
 - [[обновление|Update]]
 - [[регламенты обновлений|UpdateReglaments]]
 - [[НЕ ЗАБЫТЬ|DoNotForgot]]
+- [[сбор статистики|Statistics]]
