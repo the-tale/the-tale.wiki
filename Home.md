@@ -10,5 +10,5 @@
 - [[деплой|Deploy]]
 - [[обновление|Update]]
 - [[регламенты обновлений|UpdateReglaments]]
-- [[НЕ ЗАБЫТЬ|DoNotForgot]]
 - [[сбор статистики|Statistics]]
+- [[НЕ ЗАБЫТЬ|DoNotForgot]]
