@@ -12,3 +12,5 @@
 1. запускаем puppet
 
 1. passwd the-tale
+
+1. запускаем fabric update
