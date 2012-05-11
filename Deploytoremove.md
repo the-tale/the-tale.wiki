@@ -9,57 +9,6 @@ virtualenv /home/the-tale/env
 
 1. [[конфигурация newrelic|https://newrelic.com/docs/python/python-agent-installation]]
 
-1. ./conf/wsgi.py
-```python
-# coding: utf-8
-
-import os
-import sys
-import site
-
-site.addsitedir('/home/the-tale/env/lib/python2.7/site-packages')
-
-import django.core.handlers.wsgi
-
-# Avoid ``[Errno 13] Permission denied: '/var/www/.python-eggs'`` messages
-#os.environ['PYTHON_EGG_CACHE'] = '/www/lostquery.com/mod_wsgi/egg-cache'
-
-sys.path.append('/home/the-tale/project')
-os.environ['DJANGO_SETTINGS_MODULE'] = 'settings'
-
-import newrelic.agent
-
-newrelic.agent.initialize('/home/the-tale/conf/newrelic.ini')
-
-application = django.core.handlers.wsgi.WSGIHandler()
-
-application = newrelic.agent.wsgi_application()(application)
-```
-
-1. ./conf/settings_local.py
-```python
-# coding: utf-8
-
-DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'the-tale',
-        'USER': 'the-tale',
-        'PASSWORD': 'the-tale',
-        'HOST': 'localhost',
-        'PORT': '',
-    }
-}
-
-DCONT_DIR = "/home/the-tale/dcont/"
-
-SERVER_EMAIL = 'game@the-tale.org'
-ADMINS = (('Tiendil', 'a.eletsky@gmail.com'), )
-EMAIL_HOST = 'localhost'
-
-NEWS_FORUM_CATEGORY_SLUG = 'news'
-```
-
 1. перезапустить apache
 ```
 service apache2 reload
