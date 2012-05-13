@@ -1,25 +1,3 @@
-
-1. структура каталогов (создавать на надо)
-```
-/home/the-tale/
-               env/
-               project/
-               dcont/
-               conf/
-               logs/
-               static/
-```
-
-1. создать каталоги
-```
-mkdir /home/the-tale/dcont
-mkdir /home/the-tale/conf
-mkdir /home/the-tale/logs
-mkdir /home/the-tale/static
-
-chmod -R 777 /home/the-tale/dcont/
-```
-
 1. Установить необходимые пакеты
 ```
 aptitude update
