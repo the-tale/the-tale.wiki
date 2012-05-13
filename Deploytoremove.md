@@ -1,5 +1,3 @@
-1. [[конфигурация apache|deploy-apache]]
-
 1. [[конфигурация newrelic|https://newrelic.com/docs/python/python-agent-installation]]
 
 1. перезапустить apache
