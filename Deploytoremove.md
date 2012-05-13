@@ -1,11 +1,3 @@
-## Подготовка среды
-
-1. создать пользователя для портала
-```
-useradd the-tale -d /home/the-tale -m
-passwd the-tale
-usermod -s /bin/bash the-tale
-```
 
 1. структура каталогов (создавать на надо)
 ```
