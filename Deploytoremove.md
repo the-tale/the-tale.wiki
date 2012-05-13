@@ -1,12 +1,3 @@
-1. Конфигурация postfix (при установке указать сервером the-tale.org)
-```
-# /etc/postfix/main.cf
-myorigin = $mydomain
-#relayhost = $mydomain
-inet_interfaces = loopback-only
-local_transport = error:local delivery is disabled
-```
-
 1. [[конфигурация apache|deploy-apache]]
 
 1. [[~/conf/503.html|503.html]]
