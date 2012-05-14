@@ -12,54 +12,8 @@ hostname the-tale.org
 
 1. Сгенерировать ssh ключ и добавить в список разрешённых на github
 
-1. Обновить питоновские пакеты и устнаовить код проекта:
-```
-. ./env/bin/activate
-pip install --upgrade "git+git://github.com/Tiendil/dext.git#egg=Dext" -r https://raw.github.com/Tiendil/dext/master/requirements.txt
-
-pip install --upgrade git+git://github.com/Tiendil/pynames.git#egg=Pynames
-
-pip install --upgrade git+ssh://git@github.com/Tiendil/the-tale.git#egg=TheTale
-```
-
-1. создать символическую ссылку на код проекта
-```
-ln -s ~/env/lib/python2.7/site-packages/the_tale /home/the-tale/project
-```
-
-1. создать символическую ссылку в /home/the-tale/project/ на /home/the-tale/conf/settings_local.py
-```
-ln -s /home/the-tale/conf/settings_local.py  /home/the-tale/project/settings_local.py
-```
-
-1. создать символическую ссылку в /home/the-tale/project/static/ на ~/env/lib/python2.7/site-packages/django/contrib/admin/media
-```
-ln -s ~/env/lib/python2.7/site-packages/django/contrib/admin/media /home/the-tale/project/static/admin
-```
-
-1. перейти в каталог проекта
-```
-cd ~/project
-```
-
-1. Разрешить исполнение manage.py
-```
-chmod +x ./manage.py
-```
-
-1. Синхронизировать базу
-```
-./manage.py syncdb
-./manage.py migrate
-```
-
 1. генерация карты
 ```
 ./manage.py map_create_test_map
 ./manage.py places_sync
-```
-
-1. запустить рабочих
-```
-./scripts/workers.sh start
 ```
