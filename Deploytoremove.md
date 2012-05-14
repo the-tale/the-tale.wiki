@@ -10,14 +10,6 @@ service apache2 reload
 hostname the-tale.org
 ```
 
-1. Конфигурация RabbitMQ
-```
-rabbitmqctl add_user the-tale "the-tale"
-rabbitmqctl add_vhost "/the-tale"
-rabbitmqctl  set_permissions -p "/the-tale" "the-tale" ".*" ".*" ".*" 
-```
-Автоматический запуск, если не настроен.
-
 1. Сгенерировать ssh ключ и добавить в список разрешённых на github
 
 1. Обновить питоновские пакеты и устнаовить код проекта:
