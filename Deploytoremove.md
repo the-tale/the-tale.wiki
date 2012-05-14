@@ -10,16 +10,6 @@ service apache2 reload
 hostname the-tale.org
 ```
 
-1. Конфигурация postgres
-```
-sudo -u postgres psql postgres
-\password postgres
-Ctrl^D
-
-sudo -u postgres createuser -D -A -P the-tale
-sudo -u postgres createdb -O the-tale the-tale
-```
-
 1. Конфигурация RabbitMQ
 ```
 rabbitmqctl add_user the-tale "the-tale"
