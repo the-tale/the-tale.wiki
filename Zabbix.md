@@ -1,3 +1,3 @@
 sudo aptitude install zabbix-agent zabbix-frontend-php zabbix-server-pgsql
 
-sudo aptitude install libapache2-mod-php5
+sudo aptitude install php5-pgsql
