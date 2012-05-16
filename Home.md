@@ -9,7 +9,6 @@
 - [[список идей|Ideas]]
 - [[деплой|Deploy]]
 - [[деплой v.2|Deploy2]]
-- [[деплой на удаление|DeployToRemove]]
 - [[обновление|Update]]
 - [[регламенты обновлений|UpdateReglaments]]
 - [[сбор статистики|Statistics]]
