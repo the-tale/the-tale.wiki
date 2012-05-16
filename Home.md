@@ -9,6 +9,7 @@
 - [[список идей|Ideas]]
 - [[деплой|Deploy]]
 - [[деплой v.2|Deploy2]]
+- [[Zabbix|Zabbix]]
 - [[обновление|Update]]
 - [[регламенты обновлений|UpdateReglaments]]
 - [[сбор статистики|Statistics]]
