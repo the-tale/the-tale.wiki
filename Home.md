@@ -15,3 +15,4 @@
 - [[регламенты обновлений|UpdateReglaments]]
 - [[сбор статистики|Statistics]]
 - [[НЕ ЗАБЫТЬ|DoNotForgot]]
+- [[тексты|Texts]]
