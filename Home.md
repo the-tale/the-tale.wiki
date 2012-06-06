@@ -16,3 +16,4 @@
 - [[сбор статистики|Statistics]]
 - [[НЕ ЗАБЫТЬ|DoNotForgot]]
 - [[тексты|Texts]]
+- [[Checklist|Checklist]]
