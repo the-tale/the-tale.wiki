@@ -15,4 +15,3 @@
 - [[регламенты обновлений|UpdateReglaments]]
 - [[сбор статистики|Statistics]]
 - [[тексты|Texts]]
-- [[Checklist|Checklist]]
