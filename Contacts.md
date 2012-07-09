@@ -1,0 +1,1 @@
+skype: NightBlaze - iphone developer - сконтачить, когда устаканится геймплей (процентов на 80%)
