@@ -21,4 +21,4 @@
 - [[спасибо|Thanks]]
 - [[контакты|Contacts]]
 - [[идеи по пиару|Пиар]]
-- [[changelogs|changelogs]]
+- [[дедлайны|deadlines]]
