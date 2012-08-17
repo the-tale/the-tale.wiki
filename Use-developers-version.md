@@ -30,6 +30,11 @@ Ctrl^D
 sudo -u postgres createuser -D -A -P the-tale
 sudo -u postgres createdb -O the-tale the-tale
 ```
+```
+sudo -u postgres createuser -D -A -R -S "the-tale"
+sudo -u postgres psql --command="ALTER USER \"the-tale\" WITH PASSWORD 'the-tale';"
+sudo -u postgres createdb -O  the-tale the-tale
+```
 1. включаем виртуально окружение
 ```
 . ./env/bin/activate
@@ -74,5 +79,4 @@ cd ./the-tale/the_tale
 ./manage.py map_create_test_map
 ./manage.py places_sync
 ```
-
 
