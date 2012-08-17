@@ -1,0 +1,69 @@
+# Разворачивание девелоперской версии
+
+1. ставим убунту
+1. запускаем консоль
+1. создать каталоги 
+```
+mkdir /home/<имя пользователя>/logs
+mkdir /home/<имя пользователя>/repos
+```
+
+в каталоге repos будем хранить все репозитории
+
+1. Установить необходимые пакеты
+```
+aptitude update
+aptitude upgrade
+aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi postfix psmisc
+pip install virtualenv
+```
+1. создать виртуальное окружение
+```
+virtualenv /home/<имя пользователя>/repos/env
+```
+1. Конфигурация postgres
+```
+sudo -u postgres psql postgres
+\password postgres
+Ctrl^D
+
+sudo -u postgres createuser -D -A -P the-tale
+sudo -u postgres createdb -O the-tale the-tale
+```
+1. включаем виртуально окружение
+```
+. ./env/bin/activate
+```
+1. устанавливаем нужные приложения (позже придётся повторять эти шаги):
+```
+pip install --upgrade "git+git://github.com/Tiendil/dext.git#egg=Dext"
+pip install -r https://raw.github.com/Tiendil/dext/master/requirements.txt
+
+pip install --upgrade git+git://github.com/Tiendil/pynames.git#egg=Pynames
+pip install --upgrade git+git://github.com/Tiendil/textgen.git#egg=Textgen
+```
+1. переходим в каталог с репозиториями
+```
+cd repos
+```
+1. получаем исходники
+```
+git clone https://github.com/Tiendil/the-tale.git
+```
+1. создать собственную копию локальных настроек (для индивидуальной конфигурации игры)
+```
+cp ./the-tale/the_tale/settings_local_example.py ./the-tale/the_tale/settings_local.py
+```
+1. Синхронизировать базу
+```
+./manage.py syncdb
+./manage.py migrate
+```
+1. генерация карты
+```
+./manage.py map_create_test_map
+./manage.py places_sync
+```
+
+
+
