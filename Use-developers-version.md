@@ -21,7 +21,7 @@ sudo pip install virtualenv
 ```
 virtualenv /home/<имя пользователя>/env
 ```
-1. Конфигурация postgres
+1. Конфигурация postgres. Пароль для postgres любой, для базы "the-tale"
 ```
 sudo -u postgres psql postgres
 \password postgres
