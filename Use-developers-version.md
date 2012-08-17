@@ -12,8 +12,13 @@ mkdir /home/<имя пользователя>/repos
 ```
 aptitude update
 aptitude upgrade
-sudo aptitude install postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev psmisc
+sudo aptitude install postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev psmisc npm
 sudo pip install virtualenv
+npm install less
+```
+1. делаем доступной прогу для генерации css
+```
+sudo ln -s ~/.npm/less/1.3.0/package/bin/lessc  /usr/bin/
 ```
 1. создать виртуальное окружение
 ```
