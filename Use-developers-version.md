@@ -54,6 +54,10 @@ git clone https://github.com/Tiendil/the-tale.git
 ```
 cp ./the-tale/the_tale/settings_local_example.py ./the-tale/the_tale/settings_local.py
 ```
+1. переходим в каталог проекта
+```
+cd ./the-tale/the_tale
+```
 1. Синхронизировать базу
 ```
 ./manage.py syncdb
