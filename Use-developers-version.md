@@ -21,17 +21,18 @@ virtualenv /home/<имя пользователя>/env
 ```
 1. Конфигурация postgres. Пароль для postgres любой, для базы "the-tale"
 ```
-sudo -u postgres psql postgres
-\password postgres
-Ctrl^D
-
-sudo -u postgres createuser -D -A -P the-tale
-sudo -u postgres createdb -O the-tale the-tale
-```
-```
 sudo -u postgres createuser -D -A -R -S "the-tale"
 sudo -u postgres psql --command="ALTER USER \"the-tale\" WITH PASSWORD 'the-tale';"
 sudo -u postgres createdb -O  the-tale the-tale
+```
+в файле /etc/postgresql/9.1/main/pg_hba.conf
+делаем замену
+```
+local   all             all                                     peer
+```
+на
+```
+local   all             all                                     md5
 ```
 1. включаем виртуально окружение
 ```
@@ -68,7 +69,7 @@ cp ./the-tale/the_tale/settings_local_example.py ./the-tale/the_tale/settings_lo
 ```
 cd ./the-tale/the_tale
 ```
-1. Синхронизировать базу
+1. Синхронизировать базу (при этом просят создать админа - создаём)
 ```
 ./manage.py syncdb
 ./manage.py migrate
@@ -78,4 +79,3 @@ cd ./the-tale/the_tale
 ./manage.py map_create_test_map
 ./manage.py places_sync
 ```
-
