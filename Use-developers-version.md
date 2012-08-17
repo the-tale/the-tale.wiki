@@ -34,6 +34,12 @@ local   all             all                                     peer
 ```
 local   all             all                                     md5
 ```
+1. Конфигурация RabbitMQ
+```
+rabbitmqctl add_user the-tale "the-tale"
+rabbitmqctl add_vhost "/the-tale"
+rabbitmqctl  set_permissions -p "/the-tale" "the-tale" ".*" ".*" ".*" 
+```
 1. включаем виртуально окружение
 ```
 . ./env/bin/activate
@@ -56,7 +62,7 @@ cd repos
 ```
 git clone https://github.com/Tiendil/the-tale.git
 ```
-1. сообщаем питону где лежат исходники:
+1. сообщаем питону где лежат исходники (добавить в конец файла /home/<имя пользователя>/.bashrc а так же выполнить из консоли):
 ```
 PYTHONPATH="${PYTHONPATH}:/home/<имя пользователя>/repos/the-tale/"
 export PYTHONPATH
