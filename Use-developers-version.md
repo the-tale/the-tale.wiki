@@ -90,3 +90,27 @@ cd ./the-tale/the_tale
 ./manage.py map_create_test_map
 ./manage.py places_sync
 ```
+
+## Обновление
+1. включаем виртуально окружение и переходим в каталог с проектом
+```
+. ./env/bin/activate
+cd ./repos/the-tale
+```
+1. обвноляем нужные приложения:
+```
+pip install --upgrade "git+git://github.com/Tiendil/dext.git#egg=Dext"
+pip install -r https://raw.github.com/Tiendil/dext/master/requirements.txt
+
+pip install --upgrade git+git://github.com/Tiendil/pynames.git#egg=Pynames
+pip install --upgrade git+git://github.com/Tiendil/textgen.git#egg=Textgen
+```
+1. получаем исходники (получаем новые исходники, это можно делать с помощью любого клиента git, рекомендую http://www.syntevo.com/smartgit/index.html , доки по гиту: http://git-scm.com/book/)
+```
+git pull https://github.com/Tiendil/the-tale.git
+```
+1. актуализируем состояние базы данных
+```
+cd ./the_tale
+./manage.py migrate
+```
