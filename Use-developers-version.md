@@ -41,6 +41,8 @@ pip install -r https://raw.github.com/Tiendil/dext/master/requirements.txt
 
 pip install --upgrade git+git://github.com/Tiendil/pynames.git#egg=Pynames
 pip install --upgrade git+git://github.com/Tiendil/textgen.git#egg=Textgen
+
+pip install kombu psycopg2 south postmarkup markdown pymorphy xlrd mock
 ```
 1. переходим в каталог с репозиториями
 ```
@@ -68,6 +70,5 @@ cd ./the-tale/the_tale
 ./manage.py map_create_test_map
 ./manage.py places_sync
 ```
-
 
 
