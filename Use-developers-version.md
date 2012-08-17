@@ -19,7 +19,7 @@ sudo pip install virtualenv
 ```
 1. создать виртуальное окружение
 ```
-virtualenv /home/<имя пользователя>/repos/env
+virtualenv /home/<имя пользователя>/env
 ```
 1. Конфигурация postgres
 ```
