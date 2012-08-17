@@ -14,7 +14,7 @@ mkdir /home/<имя пользователя>/repos
 ```
 aptitude update
 aptitude upgrade
-sudo aptitude install apache2 postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev libapache2-mod-wsgi postfix psmisc
+sudo aptitude install postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev psmisc
 pip install virtualenv
 ```
 1. создать виртуальное окружение
