@@ -58,6 +58,7 @@ git clone https://github.com/Tiendil/the-tale.git
 1. сообщаем питону где лежат исходники:
 ```
 PYTHONPATH="${PYTHONPATH}:/home/<имя пользователя>/repos/the-tale/"
+export PYTHONPATH
 ```
 1. создать собственную копию локальных настроек (для индивидуальной конфигурации игры)
 ```
