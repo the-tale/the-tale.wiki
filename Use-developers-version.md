@@ -36,9 +36,9 @@ local   all             all                                     md5
 ```
 1. Конфигурация RabbitMQ
 ```
-rabbitmqctl add_user the-tale "the-tale"
-rabbitmqctl add_vhost "/the-tale"
-rabbitmqctl  set_permissions -p "/the-tale" "the-tale" ".*" ".*" ".*" 
+sudo rabbitmqctl add_user the-tale "the-tale"
+sudo rabbitmqctl add_vhost "/the-tale"
+sudo rabbitmqctl  set_permissions -p "/the-tale" "the-tale" ".*" ".*" ".*" 
 ```
 1. включаем виртуально окружение
 ```
