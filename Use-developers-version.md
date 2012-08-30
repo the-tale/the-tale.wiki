@@ -10,8 +10,8 @@ mkdir /home/<имя пользователя>/repos
 в каталоге repos будем хранить все репозитории
 1. Установить необходимые пакеты
 ```
-aptitude update
-aptitude upgrade
+sudo aptitude update
+sudo aptitude upgrade
 sudo aptitude install postgresql rabbitmq-server python-pip git emacs postgresql-server-dev-all gcc python-dev psmisc npm
 sudo pip install virtualenv
 npm install less
