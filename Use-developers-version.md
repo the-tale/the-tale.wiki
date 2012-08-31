@@ -72,11 +72,12 @@ cd repos
 ```
 git clone https://github.com/Tiendil/the-tale.git
 ```
-1. сообщаем питону где лежат исходники (добавить в конец файла /home/<имя пользователя>/.bashrc а так же выполнить из консоли):
+1. сообщаем питону где лежат исходники: добавить в конец файла /home/<имя пользователя>/.bashrc 
 ```
 PYTHONPATH="${PYTHONPATH}:/home/<имя пользователя>/repos/the-tale/"
 export PYTHONPATH
 ```
+1. что бы пути питона наверняка подтянулись ребутнуть машину
 1. создать собственную копию локальных настроек (для индивидуальной конфигурации игры)
 ```
 cp ./the-tale/the_tale/settings_local_example.py ./the-tale/the_tale/settings_local.py
