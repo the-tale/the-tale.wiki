@@ -1,6 +1,6 @@
 ## заголовок 2
 
-- раз
+- [ссылко](https://github.com/Tiendil/the-tale/wiki/test#wiki-anchor)
 - два
 
      **подзаголовок**
