@@ -16,7 +16,7 @@
 
 Прочие материалы:
 
-- Официальная инструкция по установке и запуску игры находится в файле [INSTALL.rst](https://github.com/Tiendil/the-tale/blob/master/INSTALL.rst) в корне проекта
+- Официальная инструкция по установке и запуску игры находится в файле [deploy/INSTALL.rst](https://github.com/Tiendil/the-tale/blob/develop/deploy/README.rst).
 - [[Конфигурация работы с почтой|Конфигурация-работы-с-почтой]]
 - [[Вариант настройки окружения игры на отдельном сервере|Настройка-Игры-для-продакшена]]
 - [[Continuous Integration|Continuous Integration]]
